@@ -1,0 +1,47 @@
+{
+    "Number": {
+        "0": 152,
+    },
+    "batch_size": {
+        "0": 38,
+    },
+    "dropout_fcn": {
+        "0": 0.05,
+    },
+    "dropout_gnn": {
+        "0": 0.7,
+    },
+    "gnn_nlayers": {
+        "0": 5,
+    },
+    "hidden_dims_0": {
+        "0": 80,
+    },
+    "hidden_dims_1": {
+        "0": 96.0,
+    },
+    "hidden_dims_2": {
+        "0": null,
+    },
+    "hidden_dims_3": {
+        "0": null,
+    },
+    "hidden_dims_4": {
+        "0": null,
+    },
+    "lr": {
+        "0": 0.001,
+    },
+    "n_layers": {
+        "0": 2,
+    },
+    "n_tasks": {
+        "0": 32,
+    },
+    "scheduler": {
+        "0": false,
+    },
+    "wd": {
+        "0": 0.0002,
+    }
+}
